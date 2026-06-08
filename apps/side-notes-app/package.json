@@ -53,6 +53,6 @@
     "happy-dom": "15.10.1",
     "typescript": "4.9.5",
     "vite": "^5.4.19",
-    "vitest": "0.34.6"
+    "vitest": "3.2.6"
   }
 }
