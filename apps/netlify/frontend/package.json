@@ -14,7 +14,7 @@
     "@contentful/f36-icons": "^4.1.1",
     "@contentful/f36-tokens": "^4.0.0",
     "@emotion/css": "^11.13.4",
-    "@vitejs/plugin-react": "^4.3.2",
+    "@vitejs/plugin-react": "^6.0.3",
     "date-fns": "2.30.0",
     "happy-dom": "^15.7.4",
     "lodash.get": "4.4.2",
@@ -25,8 +25,8 @@
     "react-dom": "17.0.2",
     "setimmediate": "^1.0.5",
     "uuid": "8.3.2",
-    "vite": "^5.4.19",
-    "vitest": "^2.1.9",
+    "vite": "^8.1.1",
+    "vitest": "^4.1.9",
     "whatwg-fetch": "3.6.20"
   },
   "scripts": {
