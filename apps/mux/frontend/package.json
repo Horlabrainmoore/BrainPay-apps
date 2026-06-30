@@ -25,15 +25,15 @@
     "@contentful/react-apps-toolkit": "1.2.16",
     "@mux/mux-player-react": "2.9.1",
     "@mux/mux-uploader-react": "1.0.1",
-    "@vitejs/plugin-react": "^4.3.2",
+    "@vitejs/plugin-react": "^6.0.3",
     "jsdom": "^25.0.1",
     "react": "17.0.2",
     "react-dom": "17.0.2",
     "react-error-overlay": "6.0.11",
     "stream-browserify": "^3.0.0",
     "util": "^0.12.5",
-    "vite": "^5.4.19",
-    "vitest": "^2.1.2"
+    "vite": "^8.1.0",
+    "vitest": "^4.1.9"
   },
   "scripts": {
     "start": "cross-env BROWSER=none vite",
